@@ -1,19 +1,19 @@
 # Copilot Chat
-[Grundlagen](Teams-GL-DE)
-[Introduzione](Teams-GL-IT)
-[Introduction](Teams-GL-EN)
+[Grundlagen](COPILOT-CHAT-GL-DE)
+[Introduzione](COPILOT-CHAT-IT)
+[Introduction](COPILOT-CHAT-EN)
 
 # Microsoft 365 Copilot
-[Grundlagen](Teams-GL-DE)
-[Introduzione](Teams-GL-IT)
-[Introduction](Teams-GL-EN)
+[Grundlagen](M365COPILOT-GL-DE)
+[Introduzione](M365COPILOT-GL-IT)
+[Introduction](M365COPILOT-GL-EN)
 
 # ChatGPT
-[Grundlagen](Teams-GL-DE)
-[Introduzione](Teams-GL-IT)
-[Introduction](Teams-GL-EN)
+[Grundlagen](ChatGPT-GL-DE)
+[Introduzione](ChatGPT-GL-IT)
+[Introduction](ChatGPT-GL-EN)
 
 # Copilot Agents
-[Grundlagen](Teams-GL-DE)
-[Introduzione](Teams-GL-IT)
-[Introduction](Teams-GL-EN)
+[Grundlagen](Copilot-Agents-GL-DE)
+[Introduzione](Copilot-Agents-GL-IT)
+[Introduction](Copilot-Agents-GL-EN)
