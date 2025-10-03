@@ -1,4 +1,4 @@
-# copilot-links-de-de
+# Microsoft 365 Copilot - Deutsch
 # Getting started
 [Willkommen beim App Microsoft 365 Copilot](https://support.microsoft.com/de-de/topic/welcome-to-the-microsoft-365-copilot-app-092599f1-5917-4bd6-bd59-58af628bbc39)\
 
