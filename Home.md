@@ -1,4 +1,4 @@
-# Copilot Chat
+# Microsoft 365 Copilot Chat
 [Grundlagen](COPILOT-CHAT-GL-DE)
 [Introduzione](COPILOT-CHAT-IT)
 [Introduction](COPILOT-CHAT-EN)
