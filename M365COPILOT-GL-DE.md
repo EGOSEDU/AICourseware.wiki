@@ -90,7 +90,7 @@
 
 ## Copilot in den M365 Anwendungen
 ### Outlook
-[Chatten mit Copilot in Outlook](https://support.microsoft.com/de-de/topic/chat-with-copilot-in-outlook-8090e7b3-5b1d-4c6d-9b06-02edac062f58)\
+[Chatten mit Copilot in Outlook](https://support.microsoft.com/de-de/topic/chat-with-copilot-in-outlook-8090e7b3-5b1d-4c6d-9b06-02edac062f58)
 
 ### Word
 [Inhalte mithilfe von Copilot in Word entwerfen und hinzufügen](https://support.microsoft.com/de-de/office/draft-and-add-content-with-copilot-in-word-069c91f0-9e42-4c9a-bbce-fddf5d581541)\
