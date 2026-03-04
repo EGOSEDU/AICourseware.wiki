@@ -23,7 +23,7 @@
 [Erste Schritte mit Agents in Microsoft 365 Copilot](https://support.microsoft.com/de-de/topic/get-started-with-agents-in-microsoft-365-copilot-943e563d-602d-40fa-bdd1-dbc83f582466)\
 [Von Microsoft erstellte Agents](https://support.microsoft.com/de-de/topic/agents-built-by-microsoft-9cc7cccf-b1ed-4b17-b416-2c15e5e13d5a)\
 [Erste Schritte mit Researcher in Microsoft 365 Copilot](https://support.microsoft.com/de-de/topic/get-started-with-researcher-in-microsoft-365-copilot-e63ab760-f3de-4c47-ae87-dad601b0e9c4)\
-[Erste Schritte mit Analyst in Microsoft 365 Copilot](https://support.microsoft.com/de-de/topic/get-started-with-analyst-in-microsoft-365-copilot-ff505b9c-a06c-4be9-b855-69d89b1d25d2)\
+[Erste Schritte mit Analyst in Microsoft 365 Copilot](https://support.microsoft.com/de-de/topic/get-started-with-analyst-in-microsoft-365-copilot-ff505b9c-a06c-4be9-b855-69d89b1d25d2)
 
 ## Pages in Copilot
 [Erste Schritte mit Microsoft 365 Copilot-Seiten](https://support.microsoft.com/de-de/topic/get-started-with-microsoft-365-copilot-pages-6674bd51-9ff5-42c4-9256-44d9428a726f)\
@@ -36,7 +36,7 @@
 [Umwandeln von Rohdaten in dynamische Visuals mit Microsoft 365 Copilot-Seiten](https://support.microsoft.com/de-de/topic/turn-raw-data-into-dynamic-visuals-with-microsoft-365-copilot-pages-8a88637e-87f7-4099-b1c3-1472c2ba625c)\
 [Konvertieren Ihrer Microsoft 365 Copilot-Seite in ein Word Dokument](https://support.microsoft.com/de-de/topic/convert-your-microsoft-365-copilot-page-into-a-word-document-f39f872a-4f47-408c-8fc9-2c6808c003a1)\
 [So finden Sie Ihre Microsoft 365-Copilot-Seiten](https://support.microsoft.com/de-de/topic/how-to-find-your-microsoft-365-copilot-pages-f537ea7c-6b2d-4159-9217-7f1c3a9d33ce)\
-[Häufig gestellte Fragen zu Microsoft 365 Copilot-Seiten](https://support.microsoft.com/de-de/topic/frequently-asked-questions-about-microsoft-365-copilot-pages-aaffb2d7-cbd7-4b57-a69a-69a29bd03685)\
+[Häufig gestellte Fragen zu Microsoft 365 Copilot-Seiten](https://support.microsoft.com/de-de/topic/frequently-asked-questions-about-microsoft-365-copilot-pages-aaffb2d7-cbd7-4b57-a69a-69a29bd03685)
 
 ## Notebooks
 [Erste Schritte mit Microsoft 365 Copilot-Notizbücher](https://support.microsoft.com/de-de/topic/get-started-with-microsoft-365-copilot-notebooks-0775e693-11c6-4d80-8aba-fcc81a737a06)\
